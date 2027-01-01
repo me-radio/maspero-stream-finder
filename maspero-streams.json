@@ -3,63 +3,63 @@
     "name": "راديو مصر",
     "frequency": "88.7 FM",
     "source": "https://www.maspero.eg/stream/8",
-    "url": "https://live.eu-north-1b.cf.dmcdn.net/sec2(iO43bjwMxI0EUR0hMO94MnD01agDomWpCBJiGKttf5gPKng0i9zZMUnrpNkjFx6pId806h_nN_BPU_oL09jIcfJa7cqQ9ed1zoZNjNjKhLswpNyKyqfAy-3CroXi_tosAlUFbh_NhjyhtKcLohDbK8ur4czJTBDgZMvII1NEBWEQy2FPrIXCY3vsO3Bxl9EU)/dm/008/3/x8n6dpk/s/live-aac-64.m3u8",
+    "url": "https://live.eu-north-1b.cf.dmcdn.net/sec2(rDAcWluSaYQKDc5qyHMYoCULRzgDtaGZu1buOOZx2FCzluOT1i9OVToVySmQlqgyXOR4cOt7SPouRp1YYWrss_Q4aPo1k3r95NlzoyXblm8ELuLItXD6Vhlm70XkoX1N7jbMWXkejy3_zEhWPLuRoX4Ut3guCBoL_3rTA-AcRiZTz0E4JILEstb9ke0bXeCk)/dm/008/3/x8n6dpk/s/live-aac-64.m3u8",
     "quality": "AAC-64"
   },
   {
     "name": "صوت العرب",
     "frequency": "612 AM",
     "source": "https://www.maspero.eg/stream/9",
-    "url": "https://live.eu-north-1b.cf.dmcdn.net/sec2(7uu8ljgGNKnE80lge6ptzdyyAVKv1jFgh75cYuz6fMlD1-mTz7bLWRLT-7nJWxesE-xkLareiAKc9hQAW6P2LGqduDSTgqYDV1GY9y3BlgPoMGzcNw-ra4h6dygyMQ5WFeYxBWDgZ1WF14OSRK-ybpijpVwXEAcfSuykRho3GYLjl5N1hdLqP7UO5JIdAwZX)/dm/010/3/x8n6dqq/s/live-aac-64.m3u8",
+    "url": "https://live.eu-north-1a.cf.dmcdn.net/sec2(yIAKhxBONgg4aQ-aaOISFOzZV0XGbXSNmynbnUtyfRfRUPtF0GR1f7qvRrXSlwFXl7keAlNpwe-ozNexIUV0cMNMBAf9p68JF6CUCjwXrHm3HF4n_QhYP_kSbUqkmJ5n119s0lzoqlXtjWKWUIPI3hlQBx4xuKnh6NolwrAqxr0IvxC20UgSa3oBFJKGZuRg)/dm/007/3/x8n6dqq/s/live-aac-64.m3u8",
     "quality": "AAC-64"
   },
   {
     "name": "إذاعة البرنامج العام",
     "frequency": "107.4 FM",
     "source": "https://www.maspero.eg/stream/10",
-    "url": "https://live.eu-north-1b.cf.dmcdn.net/sec2(8Vo0Dy13rGzXapTEP4ufG1kY5XLS7NFXPjw6nOUNieFe6QQqoLy5hJaxfTuboKYmljVptSm6Y0z3Hq1XzRGM6GimAPVUzHund1wXcmKCFOhC0gO_Siqkp8amSkdHSW8JQgajhCEiZyWByFxo0T9B3IsvJhYnOWt9XYJKWIB92IoSbHI1WVB30MRrESdTL0AX)/dm/010/3/x8n6dt3/s/live-aac-64.m3u8",
+    "url": "https://live.eu-north-1b.cf.dmcdn.net/sec2(iFLhJy_4hExttDDOWjNhrWL7Ofr0YNiIuOTqDtntd3t7nyMJJG1CD7zjw6u4NjJJK3Q9h014cO8-oYKqVLtmRxiV2MqTgOfW_UDeErGs3E6j5dH2VIlw9ei7xTIF3WssHWEpSlg6crEk79DIit2XoYDRLWSNolUsZZ3XR63GdWzBDhZM2TAmHimCakfNq958)/dm/010/3/x8n6dt3/s/live-aac-64.m3u8",
     "quality": "AAC-64"
   },
   {
     "name": "الشباب والرياضة",
     "frequency": "108 FM",
     "source": "https://www.maspero.eg/stream/11",
-    "url": "https://live.eu-north-1b.cf.dmcdn.net/sec2(OeB31REabCY4UgENa_th_CPGN7H9Wli1qU9tt5WpUbvvU44I_mkUqD5SRy2aRkBPpjyRVXtyz-jwLEG44b0EarL93gHFTDh9_L1QbyDmmQoKBfIC43KXkKf2r98C4cKJs9mXPefPVD0R9slFtalROHhodGyphQjIOJ3Olk9JLNaHMRXLVf8zIowAht8kTYJ2)/dm/009/3/x8n6dzo/s/live-aac-64.m3u8",
+    "url": "https://live.eu-north-1a.cf.dmcdn.net/sec2(wWBxFm4EmUgKQGXxc2m-z91zZnr6Ibn_nUyOcDs5xbMawHcx6lde41MD6RjedOqb2u97UslutmlrM5EUNGNk6iVB2ryMyGjFSafVQx7FHX74fOmbqA8dIBFFsBZyExWBoUrUntKA1PWtTdjWZnnuP3jIo5KyScsfZZF5cELzGvqCqIuIIqfpb148jpjIosLJ)/dm/010/3/x8n6dzo/s/live-aac-64.m3u8",
     "quality": "AAC-64"
   },
   {
     "name": "البرنامج الثقافي ودراما FM",
     "frequency": "91.5 FM",
     "source": "https://www.maspero.eg/stream/12",
-    "url": "https://live.eu-north-1b.cf.dmcdn.net/sec2(m2LuzyK38gyIx2Luwu-upuU1EV-yq4FwEVbHpge4JFqQdSmr5QwShnS1EYNiEhFfRMZM_kUXuqRIZgW3obKNVVFf75dclm2o3FyLG6rPod06dNqHBzqOELEZcrL8a4CQoVrJ6-ULCR1YSbidNgkEqwGtekeI8o7bCpsOHawOX7Qg3PQu5GXzxlNgghw1QDqc)/dm/006/3/x8n6eci/s/live-aac-64.m3u8",
+    "url": "https://live.eu-north-1b.cf.dmcdn.net/sec2(XQsehJQsUPeck67AtHQlYveAb-ZHVBM_dV_VIajfo2TWWuK4VXeB30VrRVn5GbhGjU1EwYWlwldj62zcwM5Ue3BlMZcgDjFrgyBGTssX33Uc6QfAMtOJs28mc4sKt4RVClmQh1EH2GRilzsQnlA7ME--G4L55gA0J70PfLLTi__82lgv0QSiY3Ai5lKFZ_0y)/dm/006/3/x8n6eci/s/live-aac-64.m3u8",
     "quality": "AAC-64"
   },
   {
     "name": "الأغاني",
     "frequency": "105.8 FM",
     "source": "https://www.maspero.eg/stream/13",
-    "url": "https://live.eu-north-1b.cf.dmcdn.net/sec2(ddpuJdpD3eNWKJSzVWtzGvRLg5IQcPolApCt4NpbPLJepmiYvcA7m2IfsZZWn9tFyPwt-fYVDpvsTesvpf36KGJy11K4WrwHGmGEOpgzgisjJj7ShPXeCn0PTEr4xe6FyIZctUcAsD2sIGgc4calSBWNeXQ8ri4_ZbIuAXoQy9Va2AzLvFs0Qey6dQHdgbMB)/dm/006/3/x8n6dyz/s/live-aac-64.m3u8",
+    "url": "https://live.eu-north-1b.cf.dmcdn.net/sec2(I8oncEa0WGxasuuF_PMBahQSNnIm5F_Rg19h7iMH3hnF_9eeHLyqlafo0liXIwJsAzgWeb1jJF8hb3iNC5O8-sqJeW-9ZNGc_XskZfUXQp5FpUZOvHlRxzAwkU-rmwpMChWcBuQzI6TAJYrZJAumbgScfOeRzeskblTREku1mbvljd2Nbr40Gsw8midH40J5)/dm/006/3/x8n6dyz/s/live-aac-64.m3u8",
     "quality": "AAC-64"
   },
   {
     "name": "إذاعة القاهرة الكبرى",
     "frequency": "102.2 FM",
     "source": "https://www.maspero.eg/stream/14",
-    "url": "https://live.eu-north-1b.cf.dmcdn.net/sec2(hlZEnj57rtaKdlY4yZA_UQIyvLjHDrHKQfIopb-GndKM59tsQMcDHU0rLdvvGfS81OkH_8WpBG4zwL4wQ028mp6z2D0jurIYEfsXcPcIP7N_wZiRAVHMXdHIDVm9vv1UPfaTDWJYUaeACkXn4gkj21Gn8T7tcNHGhTKl_k64HS2IX3s1ymfn4UnESO4GgAxN)/dm/008/3/x8n6ebs/s/live-aac-64.m3u8",
+    "url": "https://live.eu-north-1b.cf.dmcdn.net/sec2(cAgPPYGR_QJIwgmFFHlipGpyoMUwQiuu_ob75J2y7TNkQqHttFKf1TJj3gzj6d4EzTRqoT82Nt-QHENW7djKZ1cBdFumvkygiaRdDSlU62fkRNfpvj96CIHUMVEVFcERakheJstOckC-yzfF_x6PAfXFT5Nq1qn1yt8b-M4zkB5zGU82A_lyZZPpMBnTxYSC)/dm/008/3/x8n6ebs/s/live-aac-64.m3u8",
     "quality": "AAC-64"
   },
   {
     "name": "الشرق الأوسط",
     "frequency": "89.5 FM",
     "source": "https://www.maspero.eg/stream/16",
-    "url": "https://live.eu-north-1b.cf.dmcdn.net/sec2(02oglEbRu9450wYZhyl0k3mLKeacDLCXlxRWBSAovdkSAbFK-onn5d6Av_OloV82bDEIZ5tqJXPVZDOV5C3SzMkapzsLhbAPTy61C60cEHa9Kf5ZvuMQD_nCEdA4_T5xyL9wKL6IDwwyd2dVOn2awEtsyfGdrjyINo-0zNZy255gxJtk1Zo65E3_WyoDz3mY)/dm/004/3/x8n6drt/s/live-aac-64.m3u8",
+    "url": "https://live.eu-north-1b.cf.dmcdn.net/sec2(ZOYR6pTquwYMuoVpn7rrTkDF4ZBM312aeqM0CUuoZl9cJ6eb1bzzjTUGQ0Eq94Mzea4u_CxST_pVwoWn6AkfjDXOxIs2fhmrrYybAdRX7lisZg9zzPpEFz1gTQv1eRGPWSgT1epqZckG5yPOvbwuHECEqQGBzqysjj1u0d29Smw3xalobug1PyBkkkAHK5c6)/dm/004/3/x8n6drt/s/live-aac-64.m3u8",
     "quality": "AAC-64"
   },
   {
     "name": "البرنامج الأوروبي",
     "frequency": "95.4 FM",
     "source": "https://www.maspero.eg/stream/18",
-    "url": "https://live.eu-north-1b.cf.dmcdn.net/sec2(MOYdVD9GNagqOsc2qt26ROeopmginfa-kYN0TsuO15wWahGR_aFlYrnnhnyAtHXHcRZrup5tjExULfSdpgLHdNZv401CLxaLCJzhIPndcTWE4cRvhXG505K33mlcArHWZtca8N2J_uSvrSYBV1-Lvf0sGX-z7dUy919Em12Ooz3NCFDla5B8kPSJH-yTPyx8)/dm/010/3/x8n6e6w/s/live-aac-64.m3u8",
+    "url": "https://live.eu-north-1b.cf.dmcdn.net/sec2(i6q9v-tld8UjrwZe44qBXa7WuVGCdNF3EElXvRgHjr8kBky_7IPdxm4LB0vbzGommitmaqIXJO2NCruH04E3yu8h8tAQJeLIAylNBr--fvgexInW7ErgOLW6_ubQ_fBmoDBITnMgFeU9jf5Qi9t-8dl2NlcPtY74takPqfcg4ZmZhRaJUMdGVE1iF98I0lTS)/dm/010/3/x8n6e6w/s/live-aac-64.m3u8",
     "quality": "AAC-64"
   }
 ]
